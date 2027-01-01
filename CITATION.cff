@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use or reference Dojang Logic, please cite it as below."
+title: "Dojang Logic: Engineering Tenets and Zero-Trust Client Development Lifecycle (CDLC) Controls"
+authors:
+  - family-names: "Hood"
+    given-names: "James Jerrell"
+    affiliation: "Saiph House LLC"
+    orcid: "https://orcid.org/0009-0002-6456-7295"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2027-01-01"

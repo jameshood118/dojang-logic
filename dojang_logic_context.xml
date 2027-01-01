@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project_context_override id="DOJANG_LOGIC" parent_master="zenodo_context.xml" version="1.0.0" last_audited="2027-01-01T17:22:00-05:00">
+  <metadata>
+    <owner>James Jerrell Hood (jameshood118)</owner>
+    <entity>Saiph House LLC</entity>
+    <storage_target>/home/jameshood118/projects/dojang-logic/dojang_logic_context.xml</storage_target>
+    <governance_standard>S.A.F.E.H.O.O.D. / Human OS Manifest v13.0.0 / Isaac Protocol / WCAG 2.2 AA</governance_standard>
+    <purpose>Canonical standalone specification and Zenodo deposit for Dojang Logic engineering tenets in CDLC workflows.</purpose>
+  </metadata>
+  <delta_log>
+    <entry version="1.0.0" timestamp="2027-01-01T17:22:00-05:00" task="REPO_INIT">Scaffolded standalone dojang-logic repository with CC-BY-4.0 LICENSE, .zenodo.json, CITATION.cff, WCAG 2.2 AA README.md, and context ledger.</entry>
+  </delta_log>
+</project_context_override>

@@ -1,0 +1,24 @@
+{
+  "title": "Dojang Logic: Engineering Tenets and Zero-Trust Client Development Lifecycle (CDLC) Controls",
+  "description": "Standalone specification mapping the six Dojang tenets (Courtesy, Integrity, Perseverance, Self-Control, Honor, Loyalty) into deterministic software engineering, AI-assisted research custody, and Client Development Lifecycle (CDLC) controls.",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Hood, James Jerrell",
+      "affiliation": "Saiph House LLC",
+      "orcid": "0009-0002-6456-7295"
+    }
+  ],
+  "keywords": [
+    "Dojang Logic",
+    "Client Development Lifecycle",
+    "CDLC",
+    "AI Runtime Governance",
+    "Zero-Trust Provenance",
+    "Reproducible Research",
+    "WCAG 2.2 AA"
+  ]
+}
