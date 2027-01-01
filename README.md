@@ -1,5 +1,7 @@
 # Dojang Logic: Engineering Tenets for Zero-Trust CDLC
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25880961.svg)](https://doi.org/10.5281/zenodo.25880961)
+
 **Author:** James Jerrell Hood (Saiph House LLC) | **ORCID:** 0009-0002-6456-7295  
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
